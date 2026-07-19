@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.x-blue) ![Platform](https://img.shields.io/badge/Platform-Cross--platform-orange) ![Dependencies](https://img.shields.io/badge/Dependencies-None-lightgrey)
 
 A command-line tool that looks at a hash string and tells you what algorithm probably produced it, using prefix matching and length-based fingerprinting. This tool is very basic, but I decided to make it in order to fully learn and understand hashes as a concept as well as use Python dataclasses, type hints, and Literal types properly.
+
 ---
 
 ## Table of Contents
