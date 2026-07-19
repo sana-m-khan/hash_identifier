@@ -19,7 +19,7 @@ A command-line tool that looks at a hash string and tells you what algorithm pro
 
 ## Overview
 
-If you find a password hash during a pentest, a CTF, or just poking around a breach dump, you can't crack it until you know what it is. Hashcat has hundreds of modes and needs you to pick the right one, so identification always comes before cracking. This tool takes a hash and gives you its best guess at the algorithm, along with a confidence level and the reasoning behind it, so you're not just trusting a black box.
+This tool takes a hash and gives you its best guess at the algorithm, along with a confidence level and the reasoning behind it, so you're not just trusting a black box.
 
 ---
 
